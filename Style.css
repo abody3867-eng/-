@@ -1,0 +1,83 @@
+@font-face {
+    font-family: جمهورى;
+    src: url(./Jomhuria_Regular.ttf);
+}
+
+@font-face {
+    font-family: فصيح;
+    src: url(./Faseh_Regular.ttf);
+}
+
+html {
+    font-family: فصيح;
+}
+
+body {
+    background-color: #FAE0BD;
+}
+
+.Intro {
+    font-size: 40px;
+    background-color: #F6CD92;
+    width: fit-content;
+    border-right-style: solid;
+    border-right-width: 10px;
+    padding: 20px;
+    margin: auto;
+    border-radius: 10px;
+    border-right-color: #F3B968;
+    outline-color: black;
+    outline-style: solid;
+    text-align: center;
+}
+
+.FI, .SI, .TI {
+    background-color: #B8720F;
+    width: 80%;
+    box-sizing: border-box;
+    outline-color: black;
+    outline-style: solid;
+    border-radius: 10px;
+    padding: 20px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.FI p, .SI p, .TI p {
+    font-size: 70px;
+    background-color: #975D0C;
+    padding: 40px;
+    margin: auto;
+    width: fit-content;
+    border-radius: 10px;
+    outline-color: black;
+    outline-style: solid;
+    color: #FDF4E7;
+}
+
+.FI li, .SI li, .TI li{
+    color: #FAE0BD;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: 1px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    list-style-type: none;
+    background-color: #EC9213;
+    font-size: 30px;
+    border-radius: 30px;
+    border-right-color: #6D4309;
+    border-right-style: solid;
+    border-width: 50px;
+}
+
+.TI img {
+    display: block;
+    width: 300px;
+    height: 300px;
+    padding: 30px;
+    margin: 0 auto;
+    background-color: #422905;
+}
